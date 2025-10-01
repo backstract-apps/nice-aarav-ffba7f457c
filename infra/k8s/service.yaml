@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: nice-aarav-ffba7f457c-srv
+spec:
+  selector:
+    app: nice-aarav-ffba7f457c
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
